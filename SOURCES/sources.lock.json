@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "go1.25.9.src.tar.gz",
+      "gost12": "8d740b98bf4ecb98bab2183b5e166b636048cca9978ffe3ff098b69ddec0eb55",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "go1.25.9.src.tar.gz",
+      "remote_url": "https://golang.org/dl/go1.25.9.src.tar.gz",
+      "sha256": "0ec9ef8ebcea097aac37decae9f09a7218b451cd96be7d6ed513d8e4bcf909cf",
+      "size": 31997830,
+      "token": "https://golang.org/dl/go1.25.9.src.tar.gz",
+      "wanted": "go1.25.9.src.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "go1.25",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.25.9-1",
+    "name": "go1.25",
+    "release": "1",
+    "version": "1.25.9"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "go1.25.spec",
+    "gost12": "fb8bcb9d330b8a2e25415be9ba7699baf38fbe622f1c7f636fe2205211064b82",
+    "preprocessed_sha256": "4991c9f45deba4c1cda686dcfe7045fc8ac1a8b6c1f0b7d1bdcd8b7f64cd7566",
+    "sha256": "d050dc08a3dda15dfe98cf4e8fa4a1a7a6d693e7430411301c3f5422707326a8"
+  }
+}

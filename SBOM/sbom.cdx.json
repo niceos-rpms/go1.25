@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://golang.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "go1.25",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "go1.25"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.25.9-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d050dc08a3dda15dfe98cf4e8fa4a1a7a6d693e7430411301c3f5422707326a8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "924da6923db72e477b529eeebd0f1e315ac7973bbb4af81752d4918b39c05c20"
+        }
+      ],
+      "purl": "pkg:rpm/go1.25@1.25.9-1",
+      "type": "library",
+      "version": "1.25.9-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0ec9ef8ebcea097aac37decae9f09a7218b451cd96be7d6ed513d8e4bcf909cf"
+        }
+      ],
+      "name": "go1.25.9.src.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://golang.org/dl/go1.25.9.src.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "go1.25.9.src.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://golang.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "go1.25",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "go1.25"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.25.9-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d050dc08a3dda15dfe98cf4e8fa4a1a7a6d693e7430411301c3f5422707326a8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "924da6923db72e477b529eeebd0f1e315ac7973bbb4af81752d4918b39c05c20"
+        }
+      ],
+      "purl": "pkg:rpm/go1.25@1.25.9-1",
+      "type": "library",
+      "version": "1.25.9-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

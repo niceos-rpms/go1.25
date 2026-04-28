@@ -1,0 +1,72 @@
+{
+  "actions": [
+    "spec_created",
+    "source_added:go1.25.9.src.tar.gz",
+    "sources_sha256_written",
+    "sources_extra_sha256_written",
+    "sources_gost_written",
+    "sources_extra_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
+  "diff": {
+    "package": "go1.25",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": true,
+        "new": "1.25.9-1",
+        "old": null
+      },
+      "name": {
+        "changed": false,
+        "new": "go1.25",
+        "old": null
+      },
+      "release": {
+        "changed": true,
+        "new": "1",
+        "old": null
+      },
+      "version": {
+        "changed": true,
+        "new": "1.25.9",
+        "old": null
+      }
+    },
+    "sources": {
+      "added": [
+        "go1.25.9.src.tar.gz"
+      ],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 0,
+      "removed": [],
+      "unchanged": []
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": null,
+      "exists_in_core": false,
+      "new_sha256": "d050dc08a3dda15dfe98cf4e8fa4a1a7a6d693e7430411301c3f5422707326a8",
+      "old_lock_sha256": null
+    },
+    "spec_file": "go1.25.spec",
+    "status": "new"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "go1.25",
+  "run_id": "20260428T134426Z"
+}
